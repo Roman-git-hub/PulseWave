@@ -82,11 +82,7 @@ The application provides a mobile-first interface for managing and playing local
 
 ## 📦 Download
 
-PulseWave releases will be available through the GitHub Releases section.
-
-[**View Releases**](../../releases)
-
-Install the APK on a compatible Android device.
+Download the latest Android APK from [GitHub Releases](../../releases)
 
 ---
 
